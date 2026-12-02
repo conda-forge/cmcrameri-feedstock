@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.10"
+  version: "2.0.2"
 
 package:
   name: cmcrameri
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/cmcrameri/cmcrameri-${{ version }}.tar.gz
-  sha256: 38a776359040674cb4028695faf0121d0ccadb40eee0c9834eb4947674962b7e
+  sha256: 7c1c5ec8353bef64fd62b69eec0dd651a38c67016d3603a2ffd9bbcfa044c81b
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
